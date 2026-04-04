@@ -1,8 +1,8 @@
 # Hi! 👋
 
-🌱 Mobile Developer | Android, iOS, Flutter & Kotlin Multiplatform Specialist
+🌱 Mobile Developer | Android, Flutter & Kotlin Multiplatform Specialist
 
-📍 Based in Gurgaon, Haryana | 🌍 Open to remote opportunities in innovative tech spaces
+📍 Based in India | 🌍 Open to opportunities in innovative tech spaces
 
 🛠️ Expert in building scalable Android, iOS, Flutter and KMP apps with Kotlin, Swift, Dart and modern architectures
 
